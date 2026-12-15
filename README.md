@@ -62,7 +62,7 @@ superstore-sales-profitability-analysis/
 
 ## Dashboard Preview
 
-![Executive Summary Dashboard](./Screenshots/executive_summary.png)
+![Executive Summary Dashboard](./Screenshots/executive_summary.png.png)
 
 ## Conclusion
 
